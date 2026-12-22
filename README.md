@@ -3,6 +3,20 @@
 面向 Velmex VXM 步进控制器 + 旋转台（B4836 系列，Motor 1）的独立调试 / 稳定性测试 / 报告工具。
 WinForms（.NET 8，Windows x64），零第三方库（仅 `System.IO.Ports`），可直接用 Visual Studio 打开 `.sln` 拖控件。
 
+## 界面截图
+
+| 连接与参数 | 调试 |
+|---|---|
+| ![连接与参数](docs/screenshots/01-connect.png) | ![调试](docs/screenshots/02-debug.png) |
+
+| 稳定性测试（演示数据） | 测试报告 |
+|---|---|
+| ![稳定性测试](docs/screenshots/03-stability.png) | ![报告](docs/screenshots/04-report.png) |
+
+| 配置读取（TestStand 站配置） |
+|---|
+| ![配置读取](docs/screenshots/05-import.png) |
+
 ## 功能
 
 六个页面：
@@ -89,6 +103,7 @@ VelmexTableTester/
   SelfTest.cs              --self-test 假串口自检
   Program.cs               入口（--self-test / --smoke / 正常启动）
 config.example.json        配置字段示例（复制为 config.json 使用）
+docs/screenshots/          README 界面截图
 使用说明.md                使用说明与版本记录
 ```
 
