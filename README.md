@@ -34,6 +34,10 @@ WinForms（.NET 8，Windows x64），零第三方库（仅 `System.IO.Ports`）�
 
 格式：`yyyy-MM-dd HH:mm:ss.fff [级别] [类别] 内容`。
 
+## 下载
+
+- [Releases](https://github.com/charleshuang13/velmex-table-tester/releases/latest)：`VelmexTableTester_v1.1.0_win-x64.zip`（Win x64 自包含解压版，免装 .NET；解压后整个文件夹一起拷，双击 `VelmexTableTester.exe`）。
+
 ## 构建 / 发布
 
 需要 .NET 8 SDK（Windows x64）。
