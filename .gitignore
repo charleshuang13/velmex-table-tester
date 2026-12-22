@@ -1,0 +1,8 @@
+VelmexTableTester/bin/
+VelmexTableTester/obj/
+VelmexTableTester/.vs/
+dist/
+config.json
+runs/
+*.user
+.vs/
